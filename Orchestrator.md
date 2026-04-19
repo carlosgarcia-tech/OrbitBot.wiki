@@ -4,15 +4,13 @@ The Orchestrator manages multiple SubBot instances, providing health monitoring,
 
 ## Overview
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    OrchestratorService                      │
-├─────────────────────────────────────────────────────────────┤
-│  Health Check  ──▶  Every 60s interval                     │
-│  Watchdog      ──▶  Stale connection detection             │
-│  Recovery      ──▶  Auto-reconnect                         │
-│  Quarantine    ──▶  Failed bot isolation                   │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+timeline
+    title OrchestratorService Workflow
+    Health Check : Every 60s interval
+    Watchdog : Stale connection detection
+    Recovery : Auto-reconnect
+    Quarantine : Failed bot isolation
 ```
 
 ## Files
