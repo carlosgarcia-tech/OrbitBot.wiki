@@ -1,4 +1,4 @@
-# VaniaBot
+# OrbitBot
 
 A production-grade WhatsApp bot built with TypeScript and Baileys, featuring multi-instance architecture, AI integration, and robust moderation tools.
 
@@ -53,7 +53,7 @@ Groq (primary) → Gemini (backup) → Ollama (local) → Keywords
 
 ## Quick Start
 
-1. [Installation](./Installation) - Install VaniaBot
+1. [Installation](./Installation) - Install OrbitBot
 2. [Configuration](./Configuration) - Configure .env
 3. Run the bot
 4. Use `.help` to see commands
